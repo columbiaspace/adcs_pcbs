@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "RPI_COMPILED") (type "KiCad") (uri "${KIPRJMOD}/RPI_COMPILED.pretty") (options "") (descr ""))
+	(lib (name "DRV8411APWPR") (type "KiCad") (uri "${KIPRJMOD}/DRV8411APWPR.pretty") (options "") (descr ""))
+	(lib (name "Molex5037630291") (type "KiCad") (uri "${KIPRJMOD}/Molex5037630291.pretty") (options "") (descr ""))
+	(lib (name "cubesat") (type "KiCad") (uri "${KIPRJMOD}/cubesat.pretty") (options "") (descr ""))
+)
